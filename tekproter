@@ -1,17 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="sort-only" default-locale="id-ID">
   <info>
-    <title>Tekproter</title>
-    <id>http://www.zotero.org/styles/tekproter</id>
-    <link rel="self" href="http://www.zotero.org/styles/tekproter"/>
+    <title>Jurusan Peternakan Polinela</title>
+    <id>http://www.zotero.org/styles/jurusan-peternakan-polinela</id>
+    <link rel="self" href="http://www.zotero.org/styles/jurusan-peternakan-polinela"/>
     <link href="http://www.zotero.org/styles/apa" rel="template"/>
     <author>
       <name>gusmagama</name>
       <email>gusma.gama@gmail.com</email>
     </author>
+    <author>
+      <name>gusma</name>
+      <email>gusma@polinela.ac.id</email>
+    </author>
     <category citation-format="author-date"/>
     <category field="science"/>
-    <updated>2022-10-24T08:58:17+00:00</updated>
+    <published>Politeknik Negeri Lampung </published>
+    <updated>2026-11-27T09:18:31+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="id">
